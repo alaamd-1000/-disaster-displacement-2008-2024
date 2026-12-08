@@ -81,6 +81,4 @@ python -m pip install numpy pandas polars duckdb pyarrow openpyxl matplotlib sea
 •⁠  ⁠Reporting practice changes sharply over the period. The notebook measures that change but does not correct for it.
 •⁠  ⁠The regressions and the classifier describe associations in the available records. They do not establish causal effects.
 
-## Author
 
-Alaa Mahmoud, M.A. student in Social Planning, Assiut University. Research interests: disaster risk, crisis management and computational social science.
