@@ -2,6 +2,11 @@
 
 An analysis of 22,119 recorded disaster displacement events across 211 countries and territories, built in a single Jupyter notebook. It asks four questions: is displacement concentrated in a few events or spread across many; does the pattern differ by hazard type; what explains how large an event is; and what the record shows about time, capacity and very large events.
 
+This repository holds two analyses of the same event panel.
+
+•⁠  ⁠⁠ mega_events.ipynb ⁠ is the descriptive analysis, summarised in the findings below.
+•⁠  ⁠⁠ abm_displacement.ipynb ⁠ is a household-level agent-based model of displacement and return, written up in ⁠ paper.md ⁠. Its main result: the event-level concentration reported below (Gini 0.967) is reproduced by a null model in which no household is more vulnerable than any other (0.973), so that statistic describes the size distribution of disasters rather than exposure. A kin network that hosts displaced relatives cuts the displaced stock by 60% and removes long-term displacement, matching a moderate aid programme.
+
 ## Data
 
 | Source | File | Content |
@@ -15,8 +20,9 @@ The four input files are not included in this repository. Place them in a local 
 
 ## Repository contents
 
-•⁠  ⁠mega_events.ipynb: the full analysis, in numbered sections, one question per section
-•⁠  ⁠README.md: this document
+•⁠  ⁠⁠ mega_events.ipynb ⁠: the descriptive analysis, in numbered sections, one question per section
+•⁠  ⁠⁠ abm_displacement.ipynb ⁠: the household-level agent-based model of displacement and return
+•⁠  ⁠⁠ paper.md ⁠: the paper built on the model
 •⁠  ⁠Seven figures, exported from the notebook outputs and embedded below
 
 ## Findings
@@ -80,5 +86,3 @@ python -m pip install numpy pandas polars duckdb pyarrow openpyxl matplotlib sea
 •⁠  ⁠Mega events are defined as the largest 1% by displacement, so findings about that group partly reflect the definition.
 •⁠  ⁠Reporting practice changes sharply over the period. The notebook measures that change but does not correct for it.
 •⁠  ⁠The regressions and the classifier describe associations in the available records. They do not establish causal effects.
-
-
