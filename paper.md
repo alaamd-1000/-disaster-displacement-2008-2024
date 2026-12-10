@@ -175,3 +175,16 @@ The model is implemented in Python with Mesa, numpy and pandas, in the notebook 
 8. Agent-based modelling of post-disaster recovery with remote sensing data. International Journal of Disaster Risk Reduction, 2021. https://doi.org/10.1016/j.ijdrr.2021.102285
 9. Climate Change and Migration: New Insights from a Dynamic Model of Out-Migration and Return Migration. American Journal of Sociology, 2020. https://www.journals.uchicago.edu/doi/10.1086/709463
 10. Agent-based simulation of socio-technical interactions during community disaster recovery. International Journal of Disaster Risk Reduction, 2026. https://doi.org/10.1016/j.ijdrr.2026.106174
+
+
+
+    
+## Figures
+
+![Kin support and formal aid, by scenario](fig1_kin_aid.jpg)
+
+Figure 1. Displaced stock and mean duration of displacement by aid level, with and without a kin network. Philippines, 500,000 households, 2008-2024.
+
+![Household concentration across five countries](fig2_countries.jpg)
+
+Figure 2. Household-level Gini against the share of households ever displaced. Five countries, same frozen model.
